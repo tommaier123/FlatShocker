@@ -31,8 +31,8 @@ By using a custom 3D-printed bottom case, we remove the need for a spacer, makin
 - 1× USB-C port [AliExpress link](https://de.aliexpress.com/item/1005008942189266.html) or [AliExpress link](https://de.aliexpress.com/item/1005010064075298.html) (There are two versions, both work) (look around there might be a cheaper listing)
 
   <img src="https://github.com/tommaier123/FlatShocker/blob/main/Pictures/USBC.png" height="150"/>
-- 2× 15 mm stainless steel discs [AliExpress link](https://de.aliexpress.com/item/1005006358455017.html)  
-  (Thickness: 1.4 mm. **The gold-plated version is highly recommended, the raw steel is almost impossible to solder**)
+- 2× 15 mm stainless steel discs [AliExpress link](https://de.aliexpress.com/item/1005006358455017.html) or [Amazon.de link](https://www.amazon.de/dp/B0GCKT42GC)
+  (Thickness: 1.4 / 1.5 mm. **The gold-plated version is highly recommended, the raw steel is almost impossible to solder**) 
 
 ---
 
